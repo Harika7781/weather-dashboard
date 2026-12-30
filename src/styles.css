@@ -1,0 +1,9 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #eef4fb; color: #16324f; }
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px; text-align: center; }
+form { display: flex; gap: 8px; }
+input { flex: 1; min-width: 0; padding: 10px; border: 1px solid #9bb4cf; border-radius: 6px; }
+button { padding: 10px 18px; border: 0; border-radius: 6px; background: #1d5fa7; color: #fff; cursor: pointer; }
+.card { background: #fff; border-radius: 10px; padding: 12px; margin-top: 16px; }
+.temp { font-size: 3rem; margin: 8px 0; }
+.forecast { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 8px; padding: 0; list-style: none; }
+.forecast li { display: flex; flex-direction: column; gap: 4px; margin: 0; }
